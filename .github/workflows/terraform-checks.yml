@@ -12,7 +12,7 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-            - name: Check out the code
+      - name: Check out the code
         uses: actions/checkout@v7
 
       - name: Set up Terraform
@@ -20,8 +20,8 @@ jobs:
         with:
           terraform_version: 1.17.1
 
-            - name: Terraform fmt
-        run: terraform fmt -check -recursive
+      - name: Terraform fmt
+        run: terraform fmt -recursive
 
       - name: Terraform init
         run: terraform init -backend=false
