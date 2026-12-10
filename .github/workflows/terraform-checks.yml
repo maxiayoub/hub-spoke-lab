@@ -20,7 +20,7 @@ jobs:
         with:
           terraform_version: 1.17.1
 
-            - name: Terraform fmt
+      - name: Terraform fmt
         run: terraform fmt -check -recursive
 
       - name: Terraform init
